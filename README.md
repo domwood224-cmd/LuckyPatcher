@@ -1,5 +1,17 @@
 # Lucky Patcher by Chelpus [![Github All Releases](https://img.shields.io/github/downloads/AndroidAppz/LuckyPatcher/total.svg?style=flat-square)]() [![Github Releases](https://img.shields.io/github/downloads/AndroidAppz/LuckyPatcher/latest/total.svg?style=flat-square)]()
 
+## Source snapshot upgrade
+
+The repository snapshot has been updated from Android 4.4 metadata to an Android 15 compatibility baseline:
+
+- Application version: `6.5.1` (`1411`)
+- Minimum SDK: `21`
+- Target SDK: `35`
+- Debuggable and backup modes disabled
+- Android 12+ component export declarations added
+- Data extraction and backup exclusions configured
+- Decompiled layout/XML files repaired
+
 Lucky Patcher is a great Android tool to remove ads, modify apps permissions, backup and restore apps, bypass premium applications license verification, and more.
 
 To use all features, you need a rooted device.

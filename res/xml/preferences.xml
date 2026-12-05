@@ -31,4 +31,5 @@
         <PreferenceScreen android:title="@string/update" android:key="upd" android:summary="" />
         <PreferenceScreen android:title="@string/sendlog" android:key="sendlog" android:summary="" />
         <PreferenceScreen android:title="@string/aboutmenu" android:key="about" android:summary="" />
-    </PreferenceCategory> />
+    </PreferenceCategory>
+</PreferenceScreen>

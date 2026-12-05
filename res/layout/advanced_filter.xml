@@ -22,7 +22,7 @@
         </LinearLayout>
     </ScrollView>
     <LinearLayout android:gravity="top|bottom|left|right|center_vertical|fill_vertical|center_horizontal|fill_horizontal|center|fill|start|end" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp">
-        <Button android:id="@+id/ok_button" android:layout_width="UNKNOWN_DATA_0x9601" android:layout_height="UNKNOWN_DATA_0x3201" android:layout_marginLeft="10dp" android:layout_marginRight="2dp" android:minWidth="120dp" android:text="@string/usepatch" android:layout_weight="0.0" android:layout_alignParentLeft="true" android:layout_alignParentBottom="true" />
-        <Button android:id="@+id/cancel_button" android:layout_width="UNKNOWN_DATA_0x9601" android:layout_height="UNKNOWN_DATA_0x3201" android:layout_marginLeft="10dp" android:layout_marginRight="2dp" android:minWidth="120dp" android:text="@string/dontusepatch" android:layout_weight="0.0" android:layout_alignParentBottom="true" />
+        <Button android:id="@+id/ok_button" android:layout_width="150dp" android:layout_height="50dp" android:layout_marginLeft="10dp" android:layout_marginRight="2dp" android:minWidth="120dp" android:text="@string/usepatch" android:layout_weight="0.0" android:layout_alignParentLeft="true" android:layout_alignParentBottom="true" />
+        <Button android:id="@+id/cancel_button" android:layout_width="150dp" android:layout_height="50dp" android:layout_marginLeft="10dp" android:layout_marginRight="2dp" android:minWidth="120dp" android:text="@string/dontusepatch" android:layout_weight="0.0" android:layout_alignParentBottom="true" />
     </LinearLayout>
 </LinearLayout>
